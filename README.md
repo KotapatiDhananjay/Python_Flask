@@ -1,6 +1,7 @@
 Python Flask
 
 Overview
+
 Python Flask is a beginner-friendly web application developed using the Flask framework. It demonstrates the core concepts of Flask, including routing, template rendering, and form processing. The application allows users to submit their information through a registration form and displays the entered details on a confirmation page.
 
 Features
